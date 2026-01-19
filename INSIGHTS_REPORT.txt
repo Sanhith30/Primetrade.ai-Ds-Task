@@ -1,0 +1,139 @@
+================================================================================
+TRADER BEHAVIOR & MARKET SENTIMENT INSIGHTS REPORT
+================================================================================
+
+Generated: 2026-01-19 10:32:05
+
+Analysis Period: 2023-03-28 00:00:00 to 2025-06-15 00:00:00
+Total Trades Analyzed: 211,224
+Trades with PnL Data: 104,408
+
+================================================================================
+KEY FINDING 1: MARKET SENTIMENT SIGNIFICANTLY IMPACTS TRADER PERFORMANCE
+================================================================================
+
+Performance Metrics by Sentiment:
+
+Extreme Greed:
+  - Average PnL: $40.85
+  - Total PnL: $176965.49
+  - Win Rate: 78.76%
+  - Trade Count: 4,332
+
+Fear:
+  - Average PnL: $103.82
+  - Total PnL: $6699925.19
+  - Win Rate: 86.12%
+  - Trade Count: 64,536
+
+Greed:
+  - Average PnL: $167.21
+  - Total PnL: $3189616.54
+  - Win Rate: 84.94%
+  - Trade Count: 19,075
+
+Neutral:
+  - Average PnL: $56.45
+  - Total PnL: $158742.38
+  - Win Rate: 80.55%
+  - Trade Count: 2,812
+
+✓ INSIGHT: Traders perform BEST during 'Greed' market conditions
+✓ INSIGHT: Traders perform WORST during 'Extreme Greed' market conditions
+
+================================================================================
+KEY FINDING 2: TRADING BEHAVIOR VARIES BY SENTIMENT
+================================================================================
+
+Buy/Sell Ratio by Sentiment:
+  Extreme Greed: 48.4% BUY (6,962 trades)
+  Fear: 49.4% BUY (133,871 trades)
+  Greed: 42.5% BUY (36,289 trades)
+  Neutral: 49.1% BUY (7,141 trades)
+
+✓ INSIGHT: Traders use LARGEST position sizes during 'Extreme Greed'
+✓ INSIGHT: Traders use SMALLEST position sizes during 'Neutral'
+
+================================================================================
+KEY FINDING 3: TIME-BASED TRADING PATTERNS
+================================================================================
+
+Trading Activity:
+  - Peak Hour: 21:00 UTC (133,871 trades)
+  - Quietest Hour: 10:00 UTC (3 trades)
+
+Profitability by Time:
+  - Most Profitable Hour: 3:00 UTC (Avg PnL: $171.55)
+  - Least Profitable Hour: 22:00 UTC (Avg PnL: $0.32)
+
+================================================================================
+KEY FINDING 4: COIN-SPECIFIC INSIGHTS
+================================================================================
+
+Top 5 Coins by Trading Volume:
+  1. BTC: $644,232,116.63
+  2. HYPE: $141,990,206.05
+  3. SOL: $125,074,752.06
+  4. ETH: $118,280,994.07
+  5. @107: $55,760,858.63
+
+Top 5 Most Profitable Coins (min 10 trades):
+  1. @107: $2783912.92 total ($162.18 avg, 17166 trades)
+  2. HYPE: $1948484.60 total ($60.87 avg, 32011 trades)
+  3. SOL: $1639555.93 total ($325.96 avg, 5030 trades)
+  4. ETH: $1319978.84 total ($252.48 avg, 5228 trades)
+  5. BTC: $868044.73 total ($78.85 avg, 11009 trades)
+
+================================================================================
+KEY FINDING 5: RISK AND VOLATILITY PATTERNS
+================================================================================
+
+PnL Volatility by Sentiment:
+  Greed: $1579.73 (std dev)
+  Fear: $1307.25 (std dev)
+  Neutral: $1009.01 (std dev)
+  Extreme Greed: $387.34 (std dev)
+
+✓ INSIGHT: HIGHEST volatility during 'Greed' conditions
+✓ INSIGHT: LOWEST volatility during 'Extreme Greed' conditions
+
+================================================================================
+STRATEGIC RECOMMENDATIONS FOR TRADERS
+================================================================================
+
+1. SENTIMENT-BASED STRATEGY:
+   → Focus trading during 'Greed' for best risk-adjusted returns
+   → Consider reducing exposure during 'Extreme Greed' conditions
+
+2. TIMING STRATEGY:
+   → Concentrate trading around 21:00 UTC for highest liquidity
+   → Target 3:00 UTC for potentially better profitability
+
+3. ASSET SELECTION:
+   → Prioritize @107 based on historical performance
+   → Diversify across top 5 performing assets
+
+4. RISK MANAGEMENT:
+   → Increase position sizes during 'Extreme Greed' (lower risk)
+   → Reduce position sizes during 'Greed' (higher risk)
+   → Maintain stop-losses especially during extreme sentiment periods
+
+================================================================================
+SUMMARY STATISTICS
+================================================================================
+
+Overall Performance:
+  - Total PnL: $10,296,958.94
+  - Average PnL per Trade: $98.62
+  - Median PnL per Trade: $6.06
+  - Overall Win Rate: 83.20%
+
+Dataset Coverage:
+  - Unique Traders: 32
+  - Unique Assets: 246
+  - Trading Days: 7
+  - Total Volume: $1,191,187,442.46
+
+================================================================================
+END OF REPORT
+================================================================================

@@ -6,8 +6,7 @@
 
 This project analyzes the relationship between Bitcoin market sentiment (Fear & Greed Index) and trader performance on the Hyperliquid exchange. The analysis uncovers hidden patterns and delivers actionable insights for smarter trading strategies.
 
-## 📊 Datasets
-
+##  Datasets
 1. **Bitcoin Fear & Greed Index** (`fear_greed_index.csv`)
    - Date range: 2018-2024
    - Columns: timestamp, value, classification, date
